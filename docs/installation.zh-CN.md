@@ -15,4 +15,6 @@
 
 例句：“使用 X Algorithm Skill 检查这条推文，保留我的表达风格。” 支持文件上传的环境可使用仓库内的 Markdown 文件。[ChatGPT 文件上传说明](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt)
 
-升级时下载更新后的仓库 ZIP，替换本地目录或重新导入；使用平台安装器的，依照该平台方式重装。开启新会话，用 algorithm-update 检查版本。知识文件需要重新附加。仓库每日巡检与个人安装的更新各自独立。以上路径依据平台文档，尚未逐个平台实机验证。
+[GitHub Actions](https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml) 每天北京时间 13:19 巡检，也支持手动触发。仅自动接受可独立核验的点赞、回复、引用、复制链接、互关回复加权和网络外系数变化。逻辑改动和混合变更保留原知识并转入审核。主分支通过验证后，自动发布安装 ZIP、单文件 Markdown、knowledge.json 和校验值。
+
+首次升级请从[最新发布页](https://github.com/jadysfoo/x-algorithm-skill/releases/latest)安装 1.1 或以上版本。所有写作模式都按内容匹配算法规则并复核成稿，快速模式仅隐藏分析。允许联网和运行 Python 的环境在调用时自动拉取知识，缓存 24 小时，存放于 ~/.cache/x-algorithm。仅支持联网读取的环境可在会话内加载。同步不向 GitHub 发送草稿。离线时使用最近有效版本。旧版及技能程序升级仍需重新安装，各平台能力有差异。
