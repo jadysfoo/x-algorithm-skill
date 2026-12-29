@@ -34,7 +34,7 @@ class SkillTests(unittest.TestCase):
                 self.assertIn("x-algorithm/SKILL.md", package.namelist())
                 self.assertIn("x-algorithm/references/scoring.md", package.namelist())
                 self.assertIn("x-algorithm/data/algorithm-version.json", package.namelist())
-                self.assertFalse(any(p.endswith(".py") for p in package.namelist()))
+                self.assertEqual([p for p in package.namelist() if p.endswith(".py")], ["x-algorithm/scripts/sync.py"])
 
 
 class MonitorTests(unittest.TestCase):
