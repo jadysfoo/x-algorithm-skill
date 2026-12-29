@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>X Algorithm Skill · Jadys Foo</title>
+<meta name="description" content="Review posts before publishing. Get X Algorithm Skill for Muse, ChatGPT, Codex, Claude Code and other agents.">
+<meta property="og:image" content="https://jadysfoo.github.io/x-algorithm-skill/assets/social-preview.png">
+<meta name="theme-color" content="#f7f8fa">
+<link rel="stylesheet" href="studio.css">
+<script defer src="studio.js"></script>
+</head>
+<body>
+<header><div class="wrap row">
+<a href="./" class="brand"><svg aria-hidden="true" width="32" height="32" viewBox="0 0 32 32" fill="none"><rect width="32" height="32" rx="9" fill="#2359f5"/><path d="M7 23L17 9M14 23L24 9M8 9l3 4m10 6 3 4" stroke="white" stroke-width="3.2"/></svg>X Algorithm Skill</a>
+<nav><a href="https://github.com/jadysfoo/x-algorithm-skill" target="_blank" rel="noopener">GitHub ↗</a><button id="lang">中文</button><button id="theme" aria-label="Theme">◐</button></nav>
+</div></header>
+<main class="wrap">
+<section class="hero">
+<div><div class="eyebrow"><i></i><span data-zh="开源 AI 技能">Open-source agent skill</span></div>
+<h1><span data-zh="推文发出前，">Review your post.</span><br><em data-zh="再读一遍。">Keep your voice.</em></h1>
+<p data-zh="看看陌生读者能否读懂第一句，对比改写前后的差别。每条算法建议都能回到公开出处。">See what a new reader might miss, compare rewrites and trace algorithm insights back to X’s public code.</p>
+<div class="actions"><a class="primary" href="#muse" data-zh="＋ 添加到 Muse">＋ Add to Muse</a><a href="#install" data-zh="其他平台 ↓">All platforms ↓</a></div></div>
+<article class="preview">
+<canvas aria-hidden="true"></canvas>
+<div class="row"><b>X Algorithm Studio</b><small data-zh="示例预览">Example</small></div>
+<div class="meter"><div class="ring"><strong id="score">84</strong><span>/ 100</span></div><div><b data-zh="内容质量评分">Content quality</b><div id="note"></div></div></div>
+<div class="draft"><div class="switch"><button id="before" data-zh="原稿">Original</button><button id="after" data-zh="优化稿">Revised</button></div><p id="sample"></p></div>
+</article>
+</section>
+<section id="install">
+<div class="row heading"><h2 data-zh="选择你的平台">Choose your platform</h2><a href="https://github.com/jadysfoo/x-algorithm-skill/releases/latest" id="release">Latest release ↗</a></div>
+<div class="layout"><div id="platforms">
+<a href="#muse"><span class="symbol">M</span>Muse</a>
+<a href="#chatgpt"><span class="symbol">◎</span>ChatGPT</a>
+<a href="#codex"><span class="symbol">›_</span>Codex</a>
+<a href="#claude"><span class="symbol">✳</span>Claude Code</a>
+<a href="#other"><span class="symbol">↓</span><span data-zh="其他 AI 智能体">Other AI Agents</span></a>
+</div><article class="panel">
+<h3 id="title"></h3><p id="guide"></p>
+<div id="links"></div>
+<div id="editor"><div class="row"><div class="switch" id="mode"><button id="short" data-zh="简短指令">Short prompt</button><button id="full" data-zh="完整版 · 28 项">Full · 28 sections</button></div><a id="source" target="_blank" rel="noopener" data-zh="查看原文 ↗">View source ↗</a></div>
+<textarea readonly spellcheck="false" id="prompt" aria-label="Setup prompt"></textarea>
+<div class="row bottom"><button class="primary" id="copy">Copy prompt</button><span role="status" id="status"></span></div>
+</div><p id="tip"></p>
+</article></div>
+</section>
+<section class="meta">
+<div><div class="eyebrow" data-zh="公开算法知识库">Public evidence</div>
+<h2 data-zh="查看每条建议的依据">Follow the evidence</h2>
+<p data-zh="仓库每天检查 X 公开代码。可核验的参数变化自动更新，复杂变化交由维护者审核。内容评分仅用于编辑参考，不能预测曝光量。">Daily checks track X’s public code. Verified numeric changes can update automatically. More complex changes go to review. Scores describe writing quality and cannot predict reach.</p>
+<a href="https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml" data-zh="查看每日巡检 ↗">View daily checks ↗</a></div>
+<dl><dt data-zh="技能版本">Skill version</dt><dd id="ver">—</dd><dt data-zh="知识版本">Knowledge version</dt><dd id="kv">—</dd><dt data-zh="规则核验日期">Evidence reviewed</dt><dd id="date">—</dd><dt data-zh="算法规则">Rules</dt><dd><a id="rules" href="https://github.com/jadysfoo/x-algorithm-skill/blob/main/data/algorithm-rules.json">↗</a></dd></dl>
+</section></main>
+<footer><div class="wrap row"><span>Built by <a href="https://github.com/jadysfoo">Jadys Foo</a> · MIT</span><span data-zh="独立开源项目，与 X、xAI 无官方关联。">An independent project unaffiliated with X or xAI.</span></div></footer>
+<noscript><a href="https://github.com/jadysfoo/x-algorithm-skill/tree/main/muse">Muse prompts</a> · <a href="https://github.com/jadysfoo/x-algorithm-skill/releases/latest">Download</a></noscript>
+</body></html>
