@@ -32,7 +32,9 @@ Use ordinary language to select audit, optimize, rewrite, compare, quick, reply,
 
 The [ten growth claims](references/claims.md) link to scoped findings from the [public X repository](https://github.com/xai-org/x-algorithm). A coefficient on a predicted action cannot tell you how many impressions an actual interaction will generate. A denotes implementation, B official guidance or comments, C reproducible third-party research, and D an unverified hypothesis or experience. See the [reviewed revision](data/algorithm-version.json) and [rule records](data/algorithm-rules.json).
 
-[GitHub Actions](https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml) checks the default branch, commit, releases and changed files daily at 05:19 UTC or on demand. Changes go to a review issue and, where permitted, a draft PR. A maintainer checks the evidence before updating the knowledge files. To update a local installation, replace the folder with a reviewed copy.
+[GitHub Actions](https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml) checks daily at 05:19 UTC and on demand. Only isolated, validated changes to favorite, reply, quote, copy-link, mutual reply boost and out-of-network defaults can advance automatically. Mixed or structural changes go to review with the prior evidence still active. Each validated main revision publishes an install ZIP, portable Markdown, knowledge.json and checksums.
+
+Install [v1.1 or later](https://github.com/jadysfoo/x-algorithm-skill/releases/latest) once. Every writing mode checks relevant rules and rechecks the revision, even for final-copy-only requests. Where allowed, the installed Python helper fetches public evidence on use and caches it for 24 hours in ~/.cache/x-algorithm. Text-only hosts with web access can load evidence for the session. No draft is sent to GitHub. Offline hosts keep the last valid copy. Skill code changes and legacy installations require reinstallation. Host support varies.
 
 ## Privacy and development
 
