@@ -3,6 +3,8 @@ on:
   schedule:
     - cron: '19 5 * * *'
   workflow_dispatch:
+  push:
+    branches: [main]
 permissions:
   contents: read
 concurrency:
@@ -12,34 +14,60 @@ jobs:
   check:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    outputs:
-      changed: ${{ steps.inspect.outputs.changed }}
-    steps:
-      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-        with:
-          persist-credentials: false
-      - id: inspect
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          python3 scripts/check_algorithm_updates.py
-          jq -r '"changed=\(.changed)"' .monitor/report.json >> "$GITHUB_OUTPUT"
-          jq '{checked_at,changed,head:.observed.commit,branch:.observed.branch}' .monitor/report.json >> "$GITHUB_STEP_SUMMARY"
-      - if: failure()
-        run: echo "Upstream check failed. The reviewed baseline was preserved." >> "$GITHUB_STEP_SUMMARY"
-  notify:
-    needs: check
-    if: needs.check.outputs.changed == 'true'
-    runs-on: ubuntu-latest
     permissions:
       contents: write
       issues: write
       pull-requests: write
+    env:
+      BASE_BRANCH: ${{ github.event.repository.default_branch }}
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - env:
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - name: Check upstream and classify delta
+        if: github.event_name != 'push'
+        id: monitor
+        env:
           GH_TOKEN: ${{ github.token }}
-          BASE_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           python3 scripts/check_algorithm_updates.py
-          python3 scripts/review_update.py
+          state=$(python3 scripts/advance.py)
+          echo "state=$state" >> "$GITHUB_OUTPUT"
+          echo "Decision: $state" >> "$GITHUB_STEP_SUMMARY"
+          jq '{checked_at,changed,head:.observed.commit,branch:.observed.branch}' .monitor/report.json >> "$GITHUB_STEP_SUMMARY"
+      - name: Validate and build before any publication
+        run: |
+          python3 scripts/validate.py
+          python3 -m unittest discover -s tests -v
+          python3 scripts/build_release.py
+          (cd dist && sha256sum -c SHA256SUMS)
+      - name: Save verified knowledge or pending status
+        run: |
+          git add data references CHANGELOG.md
+          if ! git diff --cached --quiet; then
+            git config user.name 'github-actions[bot]'
+            git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+            git commit -m 'Refresh public evidence and review status'
+            git push origin "HEAD:refs/heads/$BASE_BRANCH"
+          fi
+      - name: Publish one complete release per revision
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          rev=$(git rev-parse HEAD)
+          test "$(git ls-remote origin "refs/heads/$BASE_BRANCH" | cut -f1)" = "$rev"
+          version=$(jq -er .skill_version data/algorithm-version.json)
+          tag="v$version-${rev:0:12}"
+          if gh release view "$tag" --json isDraft --jq '.isDraft' | grep -qx false; then
+            exit 0
+          fi
+          if ! gh release view "$tag" >/dev/null 2>&1; then
+            gh release create "$tag" --draft --target "$rev" --title "X Algorithm Skill $version" --notes-file CHANGELOG.md
+          fi
+          gh release upload "$tag" dist/*.zip dist/*.md dist/knowledge.json dist/SHA256SUMS --clobber
+          gh release edit "$tag" --draft=false --latest
+      - name: Request review of structural changes
+        if: steps.monitor.outputs.state == 'review' && !cancelled()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/review_update.py

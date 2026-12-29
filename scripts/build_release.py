@@ -1,4 +1,4 @@
-"""Build a deterministic, script-free skill ZIP and a single-file knowledge companion."""
+"""Build a deterministic, runtime-enabled skill ZIP and a single-file knowledge companion."""
 import argparse
 import hashlib
 import json
@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def build(out):
     version = json.loads((ROOT / "data/algorithm-version.json").read_text())["skill_version"]
     paths = [ROOT / name for name in ("SKILL.md", "LICENSE", "CHANGELOG.md", "NOTICE.md", "agents/openai.yaml")]
+    paths.append(ROOT / "scripts/sync.py")
     paths.extend(sorted((ROOT / "references").glob("*.md")))
     paths.extend(sorted((ROOT / "data").glob("*.json")))
     out.mkdir(parents=True, exist_ok=True)
@@ -27,7 +28,13 @@ def build(out):
     for path in included:
         parts.append("## File — " + path.relative_to(ROOT).as_posix() + "\n\n" + path.read_text(encoding="utf-8").strip())
     companion.write_bytes(("\n\n".join(parts) + "\n").encode())
-    checksums = "".join(hashlib.sha256(p.read_bytes()).hexdigest() + "  " + p.name + "\n" for p in (bundle, companion))
+    feed = out / "knowledge.json"
+    from sync import checked
+    evidence = checked(dict(schema=1,
+        version=json.loads((ROOT/"data/algorithm-version.json").read_text(encoding="utf8")),
+        rules=json.loads((ROOT/"data/algorithm-rules.json").read_text(encoding="utf8"))))
+    feed.write_bytes(json.dumps(evidence, ensure_ascii=False).encode("utf8"))
+    checksums = "".join(hashlib.sha256(p.read_bytes()).hexdigest() + "  " + p.name + "\n" for p in (bundle, companion, feed))
     (out / "SHA256SUMS").write_bytes(checksums.encode())
     return bundle
 

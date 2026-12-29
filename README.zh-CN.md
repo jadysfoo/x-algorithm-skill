@@ -32,7 +32,9 @@ Content Quality Score 是项目自定义的百分制编辑评分。开头、清�
 
 [十个增长说法的核验结果](references/claims.zh-CN.md)对应[官方公开仓库](https://github.com/xai-org/x-algorithm)的具体代码。预测项的权重无法换算成一次真实互动带来的曝光倍数。A 表示源码，B 表示官方说明、注释或平台规则，C 表示可复现的第三方研究，D 表示经验或待验证假设。[知识版本](data/algorithm-version.json) · [规则记录](data/algorithm-rules.json)
 
-[GitHub Actions](https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml) 每天 UTC 05:19 检查默认分支、提交、Release 和变更文件，也支持手动运行。发现变化后生成审阅 Issue，权限允许时建立草稿 PR。维护者核验后更新知识文件。已安装的副本需要手动替换。
+[GitHub Actions](https://github.com/jadysfoo/x-algorithm-skill/actions/workflows/algorithm-monitor.yml) 每天北京时间 13:19 巡检，也支持手动触发。仅自动接受可独立核验的点赞、回复、引用、复制链接、互关回复加权和网络外系数变化。逻辑改动和混合变更保留原知识并转入审核。主分支通过验证后，自动发布安装 ZIP、单文件 Markdown、knowledge.json 和校验值。
+
+首次升级请从[最新发布页](https://github.com/jadysfoo/x-algorithm-skill/releases/latest)安装 1.1 或以上版本。所有写作模式都按内容匹配算法规则并复核成稿，快速模式仅隐藏分析。允许联网和运行 Python 的环境在调用时自动拉取知识，缓存 24 小时，存放于 ~/.cache/x-algorithm。仅支持联网读取的环境可在会话内加载。同步不向 GitHub 发送草稿。离线时使用最近有效版本。旧版及技能程序升级仍需重新安装，各平台能力有差异。
 
 ## 隐私与开发
 
