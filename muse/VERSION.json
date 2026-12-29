@@ -1,0 +1,9 @@
+{
+  "space_name": "X Algorithm Studio",
+  "space_version": "1.0.0",
+  "minimum_skill_version": "1.1.0",
+  "last_updated": "2026-12-29",
+  "check_interval_hours": 24,
+  "prompts": {"en": "SPACE.md", "zh-CN": "SPACE.zh-CN.md"},
+  "knowledge_url": "https://github.com/jadysfoo/x-algorithm-skill/releases/latest/download/knowledge.json"
+}
