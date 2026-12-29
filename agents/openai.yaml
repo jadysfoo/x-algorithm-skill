@@ -1,0 +1,4 @@
+interface:
+  display_name: "X Algorithm Skill"
+  short_description: "Review X posts against a source-linked knowledge base"
+  default_prompt: "Use $x-algorithm to review this X post while preserving my voice."

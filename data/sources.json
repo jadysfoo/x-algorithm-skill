@@ -1,0 +1,462 @@
+[
+  {
+    "id": "pipeline",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs#L434",
+    "path": "home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs",
+    "symbol": "let sources: Vec",
+    "line": 434,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "thunder",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/sources/thunder_source.rs#L28",
+    "path": "home-mixer/sources/thunder_source.rs",
+    "symbol": "let following_list",
+    "line": 28,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "phoenix",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/sources/phoenix_source.rs#L107",
+    "path": "home-mixer/sources/phoenix_source.rs",
+    "symbol": "query.params.get(EnablePhoenixSource)",
+    "line": 107,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "request",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/util/phoenix_request.rs#L309",
+    "path": "home-mixer/util/phoenix_request.rs",
+    "symbol": "fn max_request_candidates",
+    "line": 309,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "clientcap",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/util/phoenix_request.rs#L30",
+    "path": "home-mixer/util/phoenix_request.rs",
+    "symbol": "const PHOENIX_CLIENT_MAX_CANDIDATES",
+    "line": 30,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "cap",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/params/param.rs#L1970",
+    "path": "home-mixer/params/param.rs",
+    "symbol": "PhoenixScoresResultSize,",
+    "line": 1970,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "page",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/params/config.rs#L21",
+    "path": "home-mixer/params/config.rs",
+    "symbol": "const RESULT_SIZE",
+    "line": 21,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "output",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs#L1269",
+    "path": "home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs",
+    "symbol": "fn result_size",
+    "line": 1269,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "age",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/age_filter.rs#L28",
+    "path": "home-mixer/filters/age_filter.rs",
+    "symbol": "age <= max_age",
+    "line": 28,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "agecap",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/params/config.rs#L42",
+    "path": "home-mixer/params/config.rs",
+    "symbol": "const MAX_POST_AGE",
+    "line": 42,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "agewire",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs#L491",
+    "path": "home-mixer/candidate_pipeline/phoenix_candidate_pipeline.rs",
+    "symbol": "Box::new(AgeFilter",
+    "line": 491,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "reply",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/oon_retweet_reply_filter.rs#L22",
+    "path": "home-mixer/filters/oon_retweet_reply_filter.rs",
+    "symbol": "let oon_reply_dropped",
+    "line": 22,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "predict",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/scorers/phoenix_scorer.rs#L123",
+    "path": "home-mixer/scorers/phoenix_scorer.rs",
+    "symbol": "let mut request = build_prediction_request",
+    "line": 123,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "defaults",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L5",
+    "path": "vm-ranker/params.rs",
+    "symbol": "FavoriteWeight,",
+    "line": 5,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "copy",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L41",
+    "path": "vm-ranker/params.rs",
+    "symbol": "ShareViaCopyLinkWeight,",
+    "line": 41,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "quote",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L47",
+    "path": "vm-ranker/params.rs",
+    "symbol": "param!(QuoteWeight",
+    "line": 47,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "weights",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/scoring/value_model.rs#L76",
+    "path": "vm-ranker/scoring/value_model.rs",
+    "symbol": "pub fn weights_from_params",
+    "line": 76,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "fusion",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L179",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "apply(scores.reply_score",
+    "line": 179,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "negative",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L263",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "scores.not_interested_score",
+    "line": 263,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "media",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L158",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "let vqv_weight",
+    "line": 158,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "bookmark",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/phoenix/xrex/data/recsys/history_id_lists.py#L25",
+    "path": "phoenix/xrex/data/recsys/history_id_lists.py",
+    "symbol": "\"BOOKMARK\":",
+    "line": 25,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "div",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L393",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "pub fn diversity_multiplier",
+    "line": 393,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "order",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L397",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "pub fn author_pool_counts",
+    "line": 397,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "divconfig",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L266",
+    "path": "vm-ranker/params.rs",
+    "symbol": "AuthorDiversityDecay,",
+    "line": 266,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "oon",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/scoring.rs#L416",
+    "path": "xai-value-model/scoring.rs",
+    "symbol": "fn oon_applies",
+    "line": 416,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "oonparam",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L302",
+    "path": "vm-ranker/params.rs",
+    "symbol": "    OonWeightFactor,",
+    "line": 302,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "mutual",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/weights.rs#L142",
+    "path": "xai-value-model/weights.rs",
+    "symbol": "pub fn reply_weight_for",
+    "line": 142,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "eligible",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/xai-value-model/inputs.rs#L22",
+    "path": "xai-value-model/inputs.rs",
+    "symbol": "fn bidirectional_boost_eligible",
+    "line": 22,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "boost",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/params.rs#L236",
+    "path": "vm-ranker/params.rs",
+    "symbol": "BidirectionalFollowReplyWeightBoost,",
+    "line": 236,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "history",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/docs/BIDIRECTIONAL_BOOST_CHANGE.md#L7",
+    "path": "docs/BIDIRECTIONAL_BOOST_CHANGE.md",
+    "symbol": "On July 10, 2026",
+    "line": 7,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "cold",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/scorers/author_cold_start.rs#L352",
+    "path": "home-mixer/scorers/author_cold_start.rs",
+    "symbol": "cold_start_base_eligible(c, params.follower_cap)",
+    "line": 352,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "coldparams",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/params/param.rs#L780",
+    "path": "home-mixer/params/param.rs",
+    "symbol": "ColdStartImpressionThreshold,",
+    "line": 780,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "dedup",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/scoring/content_dedup.rs#L68",
+    "path": "vm-ranker/scoring/content_dedup.rs",
+    "symbol": "let post_hit",
+    "line": 68,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "mediaid",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/scoring/content_dedup.rs#L73",
+    "path": "vm-ranker/scoring/content_dedup.rs",
+    "symbol": "let media_hit",
+    "line": 73,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "dedupgate",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/scoring/content_dedup.rs#L18",
+    "path": "vm-ranker/scoring/content_dedup.rs",
+    "symbol": "params.get(ContentDedupEnabled)",
+    "line": 18,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "seen",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/previously_seen_posts_filter.rs#L42",
+    "path": "home-mixer/filters/previously_seen_posts_filter.rs",
+    "symbol": "seen_ids.contains",
+    "line": 42,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "convo",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/dedup_conversation_filter.rs#L24",
+    "path": "home-mixer/filters/dedup_conversation_filter.rs",
+    "symbol": "if score > *best_score",
+    "line": 24,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "graph",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/author_socialgraph_filter.rs#L26",
+    "path": "home-mixer/filters/author_socialgraph_filter.rs",
+    "symbol": "let muted =",
+    "line": 26,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "vf",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/filters/vf_filter.rs#L22",
+    "path": "home-mixer/filters/vf_filter.rs",
+    "symbol": "fn should_drop_action",
+    "line": 22,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "uth",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/under-the-hood/jetfuel/routes/index.tsx#L48",
+    "path": "under-the-hood/jetfuel/routes/index.tsx",
+    "symbol": "const eligible",
+    "line": 48,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "pilot",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/under-the-hood/jetfuel/routes/_lib/ui.tsx#L13",
+    "path": "under-the-hood/jetfuel/routes/_lib/ui.tsx",
+    "symbol": "export const pilotCopy",
+    "line": 13,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "comment",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/home-mixer/params/param.rs#L499",
+    "path": "home-mixer/params/param.rs",
+    "symbol": "Directly",
+    "line": 499,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "auth",
+    "url": "https://help.x.com/en/rules-and-policies/authenticity",
+    "path": null,
+    "symbol": "Engagement Spam",
+    "line": null,
+    "commit": null,
+    "checked_on": "2026-12-27",
+    "kind": "platform-policy"
+  },
+  {
+    "id": "links",
+    "url": "https://help.x.com/en/safety-and-security/phishing-spam-and-malware-links",
+    "path": null,
+    "symbol": "Our approach to blocking links",
+    "line": null,
+    "commit": null,
+    "checked_on": "2026-12-27",
+    "kind": "platform-policy"
+  },
+  {
+    "id": "ooncontext",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/vm-ranker/scoring/value_model.rs#L176",
+    "path": "vm-ranker/scoring/value_model.rs",
+    "symbol": "let oon_weight = params.get(OonWeightFactor)",
+    "line": 176,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  },
+  {
+    "id": "label",
+    "url": "https://github.com/xai-org/x-algorithm/blob/303c941ad2758d42e51c1224782d25782e9dcdb6/visibility-filtering/rules/tweet_rules.rs#L21",
+    "path": "visibility-filtering/rules/tweet_rules.rs",
+    "symbol": "const fn fosnr_l3",
+    "line": 21,
+    "commit": "303c941ad2758d42e51c1224782d25782e9dcdb6",
+    "checked_on": "2026-12-27",
+    "kind": "upstream-file"
+  }
+]

@@ -1,0 +1,111 @@
+{
+  "name": "Content Quality Score",
+  "profile": "standard",
+  "maximum": 100,
+  "levels": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "points": "floor(maximum * level / 4 + 0.5)",
+  "dimensions": [
+    {
+      "name": "Hook",
+      "maximum": 15,
+      "question": "Does the opening earn the next line?",
+      "anchors": [
+        "No identifiable subject",
+        "Generic announcement",
+        "Subject named, payoff delayed",
+        "Specific premise fits the audience",
+        "Immediate, distinctive premise in the author's voice"
+      ]
+    },
+    {
+      "name": "Clarity",
+      "maximum": 15,
+      "question": "Can the reader say what happened or what the author means?",
+      "anchors": [
+        "Meaning contradictory",
+        "Core claim buried or unsupported by its own wording",
+        "Gist clear after rereading",
+        "Single clear claim with appropriate qualifiers",
+        "Every key term and relationship clear on the first read"
+      ]
+    },
+    {
+      "name": "Stranger Readability",
+      "maximum": 15,
+      "question": "Can someone unfamiliar with the author follow?",
+      "anchors": [
+        "Referents inaccessible",
+        "Insider references carry the premise",
+        "One inference or term needs context",
+        "Essential actors and situation named",
+        "Self-contained without unnecessary exposition"
+      ]
+    },
+    {
+      "name": "Originality",
+      "maximum": 15,
+      "question": "What does this author contribute?",
+      "anchors": [
+        "Only unattributed copying visible",
+        "Generic restatement",
+        "Identifiable stance or observation",
+        "Specific detail, interpretation or perspective",
+        "Distinctive perspective anchored in supplied material"
+      ]
+    },
+    {
+      "name": "Shareability",
+      "maximum": 15,
+      "question": "Who would send this to whom, and why?",
+      "anchors": [
+        "No discernible takeaway",
+        "Generic sentiment without a recipient",
+        "Plausible audience or reason",
+        "Specific reader and reason to pass it on",
+        "Idea travels intact with context and attribution"
+      ]
+    },
+    {
+      "name": "Save Value",
+      "maximum": 10,
+      "question": "What rewards returning to the post?",
+      "anchors": [
+        "Nothing recoverable on a second read",
+        "Faint or generic takeaway",
+        "One reusable detail or memorable moment",
+        "Clear reference, image, phrase or procedure",
+        "Lasting, easy-to-recover value appropriate to the form"
+      ]
+    },
+    {
+      "name": "Discussion Value",
+      "maximum": 10,
+      "question": "What honest response does the work make possible?",
+      "anchors": [
+        "Manipulative demand or incoherent subject",
+        "Only a generic response fits",
+        "A relevant observation could follow",
+        "A specific, meaningful exchange is possible",
+        "A precise point lets different readers contribute substantively"
+      ]
+    },
+    {
+      "name": "Readability",
+      "maximum": 5,
+      "question": "How easily does it read on a phone?",
+      "anchors": [
+        "Structure obscures meaning",
+        "Repeated friction from layout or syntax",
+        "Readable with one stumbling point",
+        "Natural pacing and legible breaks",
+        "Rhythm, line breaks and length serve the form"
+      ]
+    }
+  ]
+}

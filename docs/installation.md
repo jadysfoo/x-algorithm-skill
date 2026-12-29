@@ -1,0 +1,18 @@
+# Install and invoke
+
+Download the ZIP from [GitHub](https://github.com/jadysfoo/x-algorithm-skill/archive/refs/heads/main.zip), extract it and rename the extracted folder to `x-algorithm`. The directory named `x-algorithm` must directly contain `SKILL.md`, `references/` and `data/`. When cloning the source, use `git clone https://github.com/jadysfoo/x-algorithm-skill.git x-algorithm` to match the skill name. Python is used only for development and monitoring.
+
+| Host | Documented route |
+|---|---|
+|[ChatGPT](https://help.openai.com/en/articles/20001066-skills-in-chatgpt)|In a workspace with Skills enabled, open Skills → Add → Upload from your computer and follow the import prompt. If the workspace does not offer that flow or the picker rejects the archive, attach SKILL.md, data/algorithm-version.json and the relevant Markdown references to a chat and ask it to use the file to audit your draft.|
+|[Codex](https://developers.openai.com/codex/skills/)|Place the extracted directory at .agents/skills/x-algorithm/ in the project. Open Codex in that project and invoke $x-algorithm or ask it to review your post.|
+|[Meta Muse](https://www.meta.com/help/superintelligence/2797651547267109/)|Meta’s consumer help documents built-in skills. Third-party package installation for the consumer product is unverified. In a text chat, provide the relevant sections of SKILL.md and its references and a draft as context for that conversation. This manual prompt workflow has no persistence guarantee.|
+|[Muse Code](https://dev.meta.ai/docs/muse-code/extending)|For Meta’s developer CLI, run muse skills install ./x-algorithm --scope user from the extraction parent. Alternatively place the folder under the repository’s .agents/skills/. Ask Muse Code to use x-algorithm on a draft.|
+|[Claude Code](https://code.claude.com/docs/en/skills)|Extract to .claude/skills/x-algorithm/ in the project, start a project session, and invoke /x-algorithm with the draft or use natural language.|
+|[Cursor](https://cursor.com/docs/context/skills)|Use .cursor/skills/x-algorithm/ inside the project. Open an agent chat and ask for a review using x-algorithm. The Cursor documentation URL now resolves to the Agents Window skills guide, which explicitly lists this discovery path.|
+|[OpenClaw](https://docs.openclaw.ai/tools/skills)|Put x-algorithm/ in the workspace’s skills/ directory. Start a new session in that workspace and request an audit. Workspace allowlists can affect discovery. Git/local copies need replacement or reinstallation for updates.|
+|[Gemini CLI](https://geminicli.com/docs/cli/skills/)|Use gemini skills install ./x-algorithm from the extraction parent. Confirm the installation, inspect gemini skills list --all and request a draft review in a session with skills enabled.|
+
+For a text-only host use the skill and relevant reference files when attachments are supported. Give an explicit instruction such as “Use the attached X Algorithm Skill to optimize this draft. Keep its original language.” ChatGPT documents Markdown attachments in its [upload guide](https://help.openai.com/en/articles/8555545-uploading-files-audio-and-videos-to-chatgpt).
+
+To update, download the latest reviewed repository ZIP, replace the extracted project folder or re-import the upload, and start a fresh session. For a managed installation use its installer to reinstall the reviewed version. Reattach the new Markdown for a knowledge-file session. Ask for algorithm-update and compare the displayed version. Project CI checks the upstream independently of user installations. These routes were checked against documentation. Native installation has not been tested on each platform.
