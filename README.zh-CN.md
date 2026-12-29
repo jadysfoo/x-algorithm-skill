@@ -8,6 +8,19 @@
 
 一个基于 X 公开推荐算法、持续更新算法知识、自动检测和优化推文的开源 AI 智能体技能。
 
+## 安装到你的 AI 助手
+
+[＋ Add to Muse](https://jadysfoo.github.io/x-algorithm-skill/?lang=zh#muse) · [＋ Add to ChatGPT](https://jadysfoo.github.io/x-algorithm-skill/?lang=zh#chatgpt) · [＋ Install in Codex](https://jadysfoo.github.io/x-algorithm-skill/?lang=zh#codex) · [＋ Install in Claude Code](https://jadysfoo.github.io/x-algorithm-skill/?lang=zh#claude) · [↓ Download Skill](https://jadysfoo.github.io/x-algorithm-skill/?lang=zh#other)
+
+**Muse 空间** · 将下方指令复制到 Muse 新对话。若无法联网读取，请直接粘贴[完整的 28 项创建指令](muse/SPACE.zh-CN.md)。每位用户自行创建私人空间，功能取决于账号权限。
+
+```text
+请为我创建一个私人的 Muse 空间「X Algorithm Studio」。读取下面的完整创建指令并在空间内实际搭建，已有同名空间时保留草稿和个人设置。
+https://raw.githubusercontent.com/jadysfoo/x-algorithm-skill/main/muse/SPACE.zh-CN.md
+
+请加载 X Algorithm Skill，配置推文检测、优化、版本对比、跳转 X 和每日知识检查。仅在我点击发布按钮后打开 X，由我确认发送。无法读取文件时请告诉我粘贴完整版。完成后列出真实可用的功能和限制。
+```
+
 ## 从一条草稿开始
 
 解压仓库 ZIP，把直接包含 `SKILL.md` 的文件夹改名为 `x-algorithm`。使用 Codex 时，把该目录放进项目的 `.agents/skills/`。其他平台参见[安装说明](docs/installation.zh-CN.md)。
